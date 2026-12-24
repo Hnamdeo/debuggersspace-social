@@ -116,49 +116,59 @@ body{font-family:M,J,sans-serif;color:#0d1330;background:#f5f7ff;position:relati
 </div>
 
 <!-- S5 -->
-<div class="scene" data-s="32.24" data-e="41.8">
- <div class="a c" data-in="32.3" data-fx="burst" id="logo5" style="top:560px"><img src="mark.svg" style="width:300px;height:300px"><div style="font-family:J;font-weight:800;font-size:96px">eBizo <span class="grad">for Clinics</span></div></div>
- <div class="a c h2" id="h5a" style="top:240px">प्रोफेशनल वेबसाइट,<br><span class="grad">साफ़ रेट लिस्ट</span></div>
- <div class="a c h2" id="h5b" style="top:240px">फोन से रेट बदलें,<br><span class="grad">कुछ ही टैप में</span></div>
+<div class="scene" data-s="32.31" data-e="42.27">
+ <div class="a c" data-in="32.35" data-fx="burst" id="logo5" style="top:560px"><img src="mark.svg" style="width:300px;height:300px"><div style="font-family:J;font-weight:800;font-size:96px">eBizo <span class="grad">for Clinics</span></div></div>
+ <div class="a c h2" id="h5a" style="top:240px">प्रोफेशनल<br><span class="grad">क्लिनिक वेबसाइट</span></div>
+ <div class="a c h2" id="h5b" style="top:240px">हर बिल अपने-आप<br><span class="grad">रेट लिस्ट से</span></div>
  <div class="a phone" id="ph5" style="top:500px;height:860px">
   <div class="scr">
-   <div style="background:linear-gradient(135deg,#00b8e6,#7c4dff);color:#fff;padding:60px 30px 30px">
-    <div style="font-family:J;font-weight:800;font-size:40px">Smile Dental Clinic</div>
-    <div style="font-size:28px;font-weight:500;opacity:.9">Sample clinic · ⭐ 4.9 · Open today</div>
-    <div style="margin-top:20px;display:inline-block;background:#fff;color:#4f46e5;border-radius:40px;padding:10px 26px;font-size:28px;font-weight:800;font-family:J">📅 Book appointment</div>
+   <div id="site" style="position:absolute;inset:0">
+    <div style="background:linear-gradient(135deg,#00b8e6,#7c4dff);color:#fff;padding:70px 30px 36px">
+     <div style="font-family:J;font-weight:800;font-size:42px">Smile Dental Clinic</div>
+     <div style="font-size:28px;font-weight:500;opacity:.9">Sample clinic · ⭐ 4.9</div>
+     <div style="margin-top:22px;display:inline-block;background:#fff;color:#4f46e5;border-radius:40px;padding:12px 28px;font-size:30px;font-weight:800;font-family:J">📅 Book appointment</div>
+    </div>
+    <div style="display:flex;gap:20px;align-items:center;padding:30px">
+     <div style="width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,#cdeffd,#e3dcff);display:flex;align-items:center;justify-content:center;font-size:64px">🧑‍⚕️</div>
+     <div><div style="font-family:J;font-weight:800;font-size:34px">Dr. A. Sharma</div><div style="font-size:28px;color:#6b7393;font-weight:500">BDS, MDS · 12 yrs</div></div>
+    </div>
+    <div class="row"><span>🕘 Timings</span><span style="font-weight:500">10 am – 8 pm</span></div>
+    <div class="row"><span>📍 Map & directions</span><span>›</span></div>
+    <div class="row"><span>🦷 Services</span><span>›</span></div>
+    <div class="row" style="border:0"><span>💬 WhatsApp</span><span>›</span></div>
    </div>
-   <div style="padding:22px 30px 6px;font-size:34px;font-weight:800">रेट लिस्ट (₹)</div>
-   <div class="row" id="r1"><span>Consultation</span><span id="p1" style="padding:4px 14px;border-radius:12px">₹500</span></div>
-   <div class="row"><span>Scaling</span><span>₹1,200</span></div>
-   <div class="row"><span>Filling</span><span>₹800</span></div>
-   <div class="row"><span>RCT</span><span>₹4,500</span></div>
-   <div class="row" style="border:0"><span>X-ray</span><span>₹300</span></div>
-   <div id="toast" style="position:absolute;left:40px;right:40px;bottom:40px;background:#16b36e;color:#fff;border-radius:24px;padding:22px;text-align:center;font-size:34px;font-weight:800;opacity:0">✓ वेबसाइट अपडेट हो गई</div>
+   <div id="bill" style="position:absolute;inset:0;background:#fff;opacity:0">
+    <div style="background:#0d1330;color:#fff;padding:70px 30px 30px"><div style="font-family:J;font-weight:800;font-size:40px">🧾 Bill #1042</div><div style="font-size:28px;opacity:.8;font-weight:500">Patient: Rahul V. · Sample</div></div>
+    <div class="row bi" id="bi1"><span>Consultation</span><span>₹500 <b style="color:#16b36e">✓</b></span></div>
+    <div class="row bi" id="bi2"><span>Scaling</span><span>₹1,200 <b style="color:#16b36e">✓</b></span></div>
+    <div class="row bi" id="bi3"><span>X-ray</span><span>₹300 <b style="color:#16b36e">✓</b></span></div>
+    <div class="row" id="btot" style="font-size:40px;border:0;padding-top:30px"><span>Total</span><span>₹2,000</span></div>
+    <div id="toast" style="position:absolute;left:30px;right:30px;bottom:40px;background:#16b36e;color:#fff;border-radius:24px;padding:22px;text-align:center;font-size:32px;font-weight:800;opacity:0">✓ रेट लिस्ट के हिसाब से</div>
+   </div>
   </div>
  </div>
- <div id="finger" class="a" style="left:800px;top:960px;font-size:110px">👆</div>
 </div>
 
 <!-- S6 -->
-<div class="scene" data-s="41.8" data-e="48.56">
- <div class="a c h2" data-in="41.9" data-fx="up" style="top:250px">सब <span class="grad">एक ही ऐप</span> में</div>
- <div class="a tile card" data-in="42.4" data-fx="pop" style="left:80px;top:420px"><i>📱</i>QR रजिस्ट्रेशन</div>
- <div class="a tile card" data-in="43.9" data-fx="pop" style="left:560px;top:420px"><i>📅</i>अपॉइंटमेंट</div>
- <div class="a tile card" data-in="44.8" data-fx="pop" style="left:80px;top:760px"><i>🧾</i>बिलिंग</div>
- <div class="a tile card" data-in="45.5" data-fx="pop" style="left:560px;top:760px"><i>📝</i>प्रिस्क्रिप्शन</div>
- <div class="a c" data-in="46.4" data-fx="up" style="top:1110px"><span class="pill" style="background:#dcfce7;color:#0f7a49;font-size:42px">💬 + WhatsApp रिमाइंडर</span></div>
+<div class="scene" data-s="42.27" data-e="49.03">
+ <div class="a c h2" data-in="42.37" data-fx="up" style="top:250px">सब <span class="grad">एक ही ऐप</span> में</div>
+ <div class="a tile card" data-in="42.87" data-fx="pop" style="left:80px;top:420px"><i>📱</i>QR रजिस्ट्रेशन</div>
+ <div class="a tile card" data-in="44.37" data-fx="pop" style="left:560px;top:420px"><i>📅</i>अपॉइंटमेंट</div>
+ <div class="a tile card" data-in="45.27" data-fx="pop" style="left:80px;top:760px"><i>🧾</i>बिलिंग</div>
+ <div class="a tile card" data-in="45.97" data-fx="pop" style="left:560px;top:760px"><i>📝</i>प्रिस्क्रिप्शन</div>
+ <div class="a c" data-in="46.87" data-fx="up" style="top:1110px"><span class="pill" style="background:#dcfce7;color:#0f7a49;font-size:42px">💬 + WhatsApp रिमाइंडर</span></div>
 </div>
 
 <!-- S7 -->
-<div class="scene" data-s="48.56" data-e="99">
- <div class="a c h2" data-in="48.6" data-fx="up" style="top:240px">नियम लागू होने से पहले<br><span class="grad">तैयार हो जाइए</span></div>
- <div class="a c" data-in="50.6" data-fx="fade" style="top:500px;font-size:44px;font-weight:700">सैंपल क्लिनिक वेबसाइट के लिए कमेंट करें 👇</div>
- <div class="a card" data-in="50.8" data-fx="up" style="left:110px;top:590px;width:860px;padding:26px 30px;display:flex;align-items:center;gap:22px">
+<div class="scene" data-s="49.03" data-e="99">
+ <div class="a c h2" data-in="49.07" data-fx="up" style="top:240px">नियम लागू होने से पहले<br><span class="grad">तैयार हो जाइए</span></div>
+ <div class="a c" data-in="51.07" data-fx="fade" style="top:500px;font-size:44px;font-weight:700">सैंपल क्लिनिक वेबसाइट के लिए कमेंट करें 👇</div>
+ <div class="a card" data-in="51.27" data-fx="up" style="left:110px;top:590px;width:860px;padding:26px 30px;display:flex;align-items:center;gap:22px">
   <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#00b8e6,#7c4dff);flex:none"></div>
   <div style="flex:1;font-family:J;font-weight:800;font-size:60px;letter-spacing:4px"><span id="cm"></span><span id="caret2" style="color:#7c4dff">|</span></div>
   <div id="send" style="width:96px;height:96px;border-radius:50%;background:#7c4dff;color:#fff;display:flex;align-items:center;justify-content:center;font-size:46px">➤</div>
  </div>
- <div class="a c" data-in="53.2" data-fx="pop" style="top:800px"><img src="mark.svg" style="width:190px;height:190px"><div style="font-family:J;font-weight:800;font-size:84px;line-height:1.1">eBizo <span class="grad">AI</span></div>
+ <div class="a c" data-in="53.67" data-fx="pop" style="top:800px"><img src="mark.svg" style="width:190px;height:190px"><div style="font-family:J;font-weight:800;font-size:84px;line-height:1.1">eBizo <span class="grad">AI</span></div>
   <div style="font-family:J;font-weight:800;font-size:50px;color:#4f46e5;margin-top:14px">care.ebizo.in</div>
   <div class="small" style="font-size:30px;margin-top:10px">by Debuggers Space Solutions</div></div>
 </div>
@@ -169,9 +179,9 @@ const VO=[[0,6.92,"डॉक्टर्स, ध्यान दीजिए!|�
 [6.92,9.09,"इसके तहत क्लिनिक, लैब और अस्पताल को|अपनी हर सेवा के रेट की लिस्ट दिखानी होगी,|और उस रेट से ज़्यादा चार्ज नहीं कर सकते।"],
 [16.01,7.63,"नियम तोड़ने पर पचास हज़ार रुपये से लेकर,|बार-बार गलती पर,|पाँच लाख रुपये तक का जुर्माना हो सकता है।"],
 [23.64,8.59,"और आज मरीज़ क्लिनिक आने से पहले,|गूगल पर आपको खोजते हैं।|व्हाट्सऐप पर धुंधली फोटो वाली रेट लिस्ट से|भरोसा नहीं बनता।"],
-[32.24,9.56,"eBizo for Clinics के साथ|पाइए अपनी प्रोफेशनल वेबसाइट,|जिस पर आपकी रेट लिस्ट साफ़ दिखे।|रेट बदलना हो, तो बस फोन से, कुछ ही टैप में।"],
-[41.8,6.77,"मरीज़ QR कोड से खुद रजिस्टर करें,|और अपॉइंटमेंट, बिलिंग, प्रिस्क्रिप्शन,|सब एक ही ऐप में।"],
-[48.56,6.19,"नियम लागू होने से पहले तैयार हो जाइए।|सैंपल क्लिनिक वेबसाइट के लिए|कमेंट करें, CLINIC."]];
+[32.31,9.95,"eBizo for Clinics के साथ|पाइए अपनी प्रोफेशनल क्लिनिक वेबसाइट।|और हर बिल अपने-आप आपकी रेट लिस्ट से बनता है,|तो ज़्यादा चार्ज की गलती नहीं होती।"],
+[42.27,6.77,"मरीज़ QR कोड से खुद रजिस्टर करें,|और अपॉइंटमेंट, बिलिंग, प्रिस्क्रिप्शन,|सब एक ही ऐप में।"],
+[49.03,6.11,"नियम लागू होने से पहले तैयार हो जाइए।|सैंपल क्लिनिक वेबसाइट के लिए|कमेंट करें, CLINIC."]];
 const CH=[];for(const[s,d,t]of VO){const parts=t.split('|');const tot=parts.reduce((a,p)=>a+p.length,0);let c=s;for(const p of parts){const dd=d*p.length/tot;CH.push([c,c+dd,p]);c+=dd;}}
 const cl=x=>Math.max(0,Math.min(1,x));
 const eo=x=>1-Math.pow(1-x,3);
@@ -195,24 +205,23 @@ window.render=function(t){
  const q='clinic near me',n=Math.floor(cl((t-24.6)/1.3)*q.length);document.getElementById('q').textContent=q.slice(0,n);
  document.getElementById('caret').style.opacity=(Math.floor(t*2.5)%2)?1:0;
  const res=document.getElementById('res');const k=t<26.1?0:Math.min(3,1+Math.floor((t-26.1)/.35));
- if(res.dataset.k!=k){res.dataset.k=k;const items=[['Smile Dental Clinic','⭐ 4.9 · रेट लिस्ट ✓ · Open'],['City Care Clinic','⭐ 4.7 · Website ✓'],['Shree Hospital','⭐ 4.6 · Book online ✓']];
+ if(res.dataset.k!=k){res.dataset.k=k;const items=[['Smile Dental Clinic','⭐ 4.9 · Website ✓ · Open'],['City Care Clinic','⭐ 4.7 · Website ✓'],['Shree Hospital','⭐ 4.6 · Book online ✓']];
   res.innerHTML=items.slice(0,k).map(([a,b])=>`<div style="border:2px solid #eef0f7;border-radius:24px;padding:22px 24px;margin-bottom:18px"><div style="font-family:J;font-weight:800;font-size:34px;color:#1a0dab">${a}</div><div style="font-size:28px;font-weight:700;color:#3c4043">${b}</div></div>`).join('');}
  const w=prog(t,28.2,.4);document.getElementById('wa').style.opacity=w;document.getElementById('g').style.opacity=1-w;
  const xo=prog(t,29.6,.35);const X=document.getElementById('x');X.style.opacity=xo;X.style.transform=`scale(${.5+.5*eb(xo)})`;
  const ha=document.getElementById('h4a'),hb=document.getElementById('h4b');if(t>=28.2){const p=prog(t,28.2,.4);ha.style.opacity=1-p;hb.style.opacity=eo(p);hb.style.transform=`translateY(${(1-eo(p))*50}px)`;}else hb.style.opacity=0;
  // S5
- const lg=document.getElementById('logo5');if(t>33.5){const p=prog(t,33.5,.4);lg.style.opacity=1-p;lg.style.transform=`scale(${1+p*.3})`;}
- const pin=prog(t,33.7,.6);const ph=document.getElementById('ph5');ph.style.opacity=eo(pin);ph.style.transform=`translateY(${(1-eo(pin))*120}px)`;
- const h5a=document.getElementById('h5a'),h5b=document.getElementById('h5b');const sw=prog(t,37.2,.4);
- h5a.style.opacity=eo(prog(t,33.8,.5))*(1-sw);h5b.style.opacity=eo(sw);h5b.style.transform=`translateY(${(1-eo(sw))*50}px)`;
- const fg=document.getElementById('finger');const fp=prog(t,37.6,.6);fg.style.opacity=t<37.6?0:(t>39.6?1-prog(t,39.6,.3):1);
- fg.style.transform=`translate(${(1-eo(fp))*120}px,${(1-eo(fp))*160}px) scale(${t>38.25&&t<38.5?.88:1})`;
- const p1=document.getElementById('p1');p1.textContent=t>38.6?'₹450':'₹500';p1.style.background=t>38.3&&t<40.8?'#fff1c2':'transparent';p1.style.outline=t>38.3&&t<38.6?'4px solid #7c4dff':'none';
- const ts=prog(t,38.9,.35);const T=document.getElementById('toast');T.style.opacity=t>40.9?1-prog(t,40.9,.3):eo(ts);T.style.transform=`translateY(${(1-eo(ts))*40}px)`;
+ const lg=document.getElementById('logo5');if(t>33.6){const p=prog(t,33.6,.4);lg.style.opacity=1-p;lg.style.transform=`scale(${1+p*.3})`;}
+ const pin=prog(t,33.8,.6);const ph=document.getElementById('ph5');ph.style.opacity=eo(pin);ph.style.transform=`translateY(${(1-eo(pin))*120}px)`;
+ const h5a=document.getElementById('h5a'),h5b=document.getElementById('h5b');const sw=prog(t,36.6,.4);
+ h5a.style.opacity=eo(prog(t,33.9,.5))*(1-sw);h5b.style.opacity=eo(sw);h5b.style.transform=`translateY(${(1-eo(sw))*50}px)`;
+ document.getElementById('bill').style.opacity=sw;document.getElementById('site').style.opacity=1-sw;
+ [['bi1',37.2],['bi2',37.7],['bi3',38.2],['btot',38.8]].forEach(([id,a])=>{const p=prog(t,a,.4),el=document.getElementById(id);el.style.opacity=eo(p);el.style.transform=`translateX(${(1-eo(p))*60}px)`;});
+ const ts=prog(t,39.4,.35);const T=document.getElementById('toast');T.style.opacity=eo(ts);T.style.transform=`translateY(${(1-eo(ts))*40}px)`;
  // S7 comment
- const cm='CLINIC',m=Math.floor(cl((t-51.4)/1.1)*cm.length);document.getElementById('cm').textContent=cm.slice(0,m);
+ const cm='CLINIC',m=Math.floor(cl((t-51.87)/1.1)*cm.length);document.getElementById('cm').textContent=cm.slice(0,m);
  document.getElementById('caret2').style.opacity=(Math.floor(t*2.5)%2)?1:0;
- const sd=document.getElementById('send');const sp=prog(t,52.7,.4);sd.style.transform=`scale(${1+Math.sin(sp*Math.PI)*.25})`;
+ const sd=document.getElementById('send');const sp=prog(t,53.17,.4);sd.style.transform=`scale(${1+Math.sin(sp*Math.PI)*.25})`;
  // captions
  let cap='';for(const[a,b,p]of CH)if(t>=a&&t<b)cap=p;const C=document.getElementById('cap');C.textContent=cap;C.style.display=cap?'inline-block':'none';
 };
